@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0 user-scalable=no">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css" integrity="sha512-KfkfwYDsLkIlwQp6LFnl8zNdLGxu9YAA1QvwINks4PhcElQSvqcyVLLD9aMhXd13uQjoXtEKNosOWaZqXgel0g==" crossorigin="anonymous" referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="estilo.css">
+    <title>SC Desarrollador Web</title>
+    
+    
+</head>
+
+<header>
+
+    
+<body>
+
+       
+
+
+
+    <!-- SECCION I N I C I O -->
+    <section id="inicio">
+        <div class="contenido">
+            <header>
+                <div class="contenido-header">
+                    <h1>/SC/</h1>
+                    <nav id="nav" class="">
+                 <ul id="links">
+    <li><a href="#inicio" class="seleccionado" onclick="seleccionar(this)">INICIO</a></li>
+    <li><a href="#sobremi" onclick="seleccionar(this)">SOBRE MI</a></li>
+    <li><a href="#servicios" onclick="seleccionar(this)">SERVICIOS</a></li>
+    <li><a href="#proyectos" onclick="seleccionar(this)">PORTFOLIO</a></li>
+    <li><a href="#contacto" onclick="seleccionar(this)">CONTACTO</a></li>
+<li><a href="#" onclick="event.preventDefault(); abrirModal();">REGISTRAR</a></li>
+
+</ul>
+
+
+                    </nav>
+
+                    <!-- Icono del menu responsive -->
+                    <div id="icono-nav" onclick="responsiveMenu()">
+                        <i class="fa-solid fa-bars"></i>
+                    </div>
+
+
+                    <div class="redes">
+                        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram-square"></i></a>
+                    </div>
+                </div>
+            </header>
+            <div class="presentacion">
+                <p class="bienvenida">Bienvenidos</p>
+                <h2>Soy <span>RIVERA AUJATOMA CRISTHIAN ESNIADER</span>, Desarrollador Web</h2>
+                <p class="descripcion"> Utilizo lenguajes de programación como HTML, CSS tambien en diseño grafico  
+                    Photoshop
+                </p>
+                <a href="#proyectos">Ir a Portafolio</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCION S O B R E M I -->
+    <section id="sobremi">
+        <div class="contenedor-foto">
+            <img src="img/foto.jpg" alt="">
+        </div>
+        <div class="sobremi">
+            <p class="titulo-seccion">Sobre Mi</p>
+            <h2>Hola, Soy <span>RIVERA AUJATOMA CRISTHIAN ESNAIDER</span> </h2>
+            <p> Utilizo lenguajes de programación como HTML, CSS tambien en diseño grafico  
+                Photoshop</p>
+            <h3>Desarrollador Web</h3>
+           
+            <a href="#">Descargar CV</a>
+        </div>
+    </section>
+
+    <!-- SECCION S E R V I C I O S -->
+    <section id="servicios">
+        <h3 class="titulo-seccion">MIS SERVICIOS</h3>
+        <div class="fila">
+            <div class="servicio">
+                <span class="icono"> <i class="fa-solid fa-code"></i></span>
+                <h4>Diseño de Sitios Web</h4>
+                <hr>
+                <ul class="servicios-tag">
+                    <li>Web</li>
+                    <li>Graphic</li>
+                    <li>SEO</li>
+                </ul>
+                <p>Creo sitios web visualmente atractivos, responsivos y fáciles de usar. Utilizo HTML, CSS, JS y frameworks como Bootstrap, cuidando la experiencia del usuario y la accesibilidad. </p>
+            </div>
+            <div class="servicio">
+                <span class="icono"><i class="fa-solid fa-file-code"></i></span>
+                <h4>Porgramación PHP</h4>
+                <hr>
+                <ul class="servicios-tag">
+                    <li>Web</li>
+                    <li>Graphic</li>
+                    <li>SEO</li>
+                </ul>
+                <p>Desarrollo de sitios web dinámicos con PHP. Manejo de formularios, sesiones, autenticación, conexión a MySQL y generación de contenido dinámico. Proyectos realizados: scrapers de noticias, páginas administrables y sistemas escolares.
+
+</p>
+            </div>
+            <div class="servicio">
+                <span class="icono"><i class="fa-solid fa-arrow-trend-up"></i></span>
+                <h4>Posicionamiento SEO</h4>
+                <hr>
+                <ul class="servicios-tag">
+                    <li>Web</li>
+                    <li>Graphic</li>
+                    <li>SEO</li>
+                </ul>
+                <p>Optimizo sitios web para mejorar su posicionamiento en buscadores, aplicando buenas prácticas como etiquetas HTML correctas, contenido con palabras clave, URLs amigables y velocidad de carga optimizada.
+
+</p>
+            </div>
+        </div>
+        <div class="fila">
+            <div class="servicio">
+                <span class="icono"><i class="fa-solid fa-database"></i></span>
+                <h4>Alojamiento de Sitios</h4>
+                <hr>
+                <ul class="servicios-tag">
+                    <li>Web</li>
+                    <li>Graphic</li>
+                    <li>SEO</li>
+                </ul>
+                <p>Subo y gestiono sitios web en servidores utilizando herramientas como cPanel, FTP y phpMyAdmin. Experiencia en hosting compartido, VPS y servidores locales para sitios en PHP, HTML y MySQL.</p>
+            </div>
+            <div class="servicio">
+                <span class="icono"><i class="fa-solid fa-palette"></i></span>
+                <h4>Diseñador Gráfico</h4>
+                <hr>
+                <ul class="servicios-tag">
+                    <li>Web</li>
+                    <li>Graphic</li>
+                    <li>SEO</li>
+                </ul>
+                <p>Diseño logotipos, banners y contenido visual con herramientas como Photoshop, Illustrator y Canva. Creo piezas que reflejan identidad de marca y comunican con claridad y estética.</p>
+            </div>
+            <div class="servicio">
+                <span class="icono"><i class="fa-solid fa-person-circle-question"></i></span>
+                <h4>Consultor Externo</h4>
+                <hr>
+                <ul class="servicios-tag">
+                    <li>Web</li>
+                    <li>Graphic</li>
+                    <li>SEO</li>
+                </ul>
+                <p>Asesoro en proyectos tecnológicos y digitales, proponiendo soluciones prácticas y estratégicas. Acompaño en la toma de decisiones, documentación técnica y mejora de procesos.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCION H A B I L I D A D E S -->
+    <div class="contenedor-skills" id="skills">
+        <h3>HABILIDADES </h3>
+        <div class="skill">
+            <div class="info">
+                <p> <span class="lista"> </span>Html & Css</p>
+                <span class="porcentaje">80%</span>
+            </div>
+
+            <div class="barra">
+                <div class="" id="html"></div>
+            </div>
+        </div>
+        <div class="skill">
+            <div class="info">
+                <p> <span class="lista"> </span>Photoshop</p>
+                <span class="porcentaje">70%</span>
+            </div>
+
+            <div class="barra">
+                <div class="" id="js"></div>
+            </div>
+        </div>
+        <div class="skill">
+            <div class="info">
+                <p> <span class="lista"> </span>Bases de Datos</p>
+                <span class="porcentaje">90%</span>
+            </div>
+
+            <div class="barra">
+                <div class="" id="bd"></div>
+            </div>
+        </div>
+        <div class="skill">
+            <div class="info">
+                <p> <span class="lista"> </span>Photoshop</p>
+                <span class="porcentaje">85%</span>
+            </div>
+
+            <div class="barra">
+                <div class="" id="ps"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SECCION PORTAFOLIO -->
+  <!-- SECCION PORTAFOLIO -->
+<section id="proyectos">
+  <h2>Proyectos</h2>
+  <div class="contenedor-proyectos">
+
+    <!-- Proyecto 1 -->
+    <div class="proyecto">
+      <img src="img/semana1.png" alt="Semana1">
+      <div class="overlay">
+        <div class="info">
+          <h4>Semana1</h4>
+          <p>Descripción de Semana1</p>
+          <a href="img/Brown and White Minimalist Ceramic Product Catalogue Presentation (1).pdf" download class="btn-descargar">Descargar PDF</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Proyecto 2 -->
+    <div class="proyecto">
+      <img src="img/semana2.png" alt="Semana2">
+      <div class="overlay">
+        <div class="info">
+          <h4>Semana2</h4>
+          <p>Descripción de Semana2</p>
+          <a href="img/ACTIVIDAD_BD_SEMANA 2.pdf" download class="btn-descargar">Descargar PDF</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Proyecto 3 -->
+    <div class="proyecto">
+      <img src="img/semana3.png" alt="Semana3">
+      <div class="overlay">
+        <div class="info">
+          <h4>Semana3</h4>
+          <p>Descripción de Semana3</p>
+          <a href="img/ACTIVIDAD_BD_SEMANA 3.pdf" download class="btn-descargar">Descargar PDF</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Proyecto 4 -->
+    <div class="proyecto">
+      <img src="img/semana4.png" alt="Semana4">
+      <div class="overlay">
+        <div class="info">
+          <h4>Semana4</h4>
+          <p>Descripción de Semana4</p>
+          <a href="img/RIVERA AUJATOMA CRISTIAN ESNAIDER_SEMANA 4.pdf" download class="btn-descargar">Descargar PDF</a>
+        </div>
+      </div>
+    </div>
+
+   
+
+
+    <!-- Proyecto 7 -->
+    <div class="proyecto">
+      <img src="img/semana7.png" alt="Semana7">
+      <div class="overlay">
+        <div class="info">
+          <h4>Semana7</h4>
+          <p>Descripción de Semana7</p>
+          <a href="img/CONSULTAS SOBRE UNA TABLA_semana 7.pdf" download class="btn-descargar">Descargar PDF</a>
+        </div>
+      </div>
+    </div>
+
+  
+
+    <!-- Proyecto 9 -->
+    <div class="proyecto">
+      <img src="img/semana9.png" alt="Semana9">
+      <div class="overlay">
+        <div class="info">
+          <h4>Semana9</h4>
+          <p>Descripción de Semana9</p>
+          <a href="img/PRACTICA_BASE DE DATOS_SEMANA 9.pdf" download class="btn-descargar">Descargar PDF</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Proyecto 10 -->
+    <div class="proyecto">
+      <img src="img/semana10.png" alt="Semana10">
+      <div class="overlay">
+        <div class="info">
+          <h4>Semana10</h4>
+          <p>Descripción de Semana10</p>
+          <a href="img/base de datos tarea.pdf" download class="btn-descargar">Descargar PDF</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Proyecto 11 -->
+    <div class="proyecto">
+      <img src="img/semana11.png" alt="Proyecto 11">
+      <div class="overlay">
+        <div class="info">
+          <h4>Proyecto 11</h4>
+          <p>Descripción del proyecto 11.</p>
+          <a href="img/instalacion sql server.pdf" download class="btn-descargar">Descargar PDF</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Proyecto 12 -->
+    <div class="proyecto">
+      <img src="img/semana12.png" alt="Proyecto 12">
+      <div class="overlay">
+        <div class="info">
+          <h4>Proyecto 12</h4>
+          <p>Descripción del proyecto 12.</p>
+          <a href="img/Manual de Instalación y Configuración de Microsoft Azure.pdf" download class="btn-descargar">Descargar PDF</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Proyecto 13 -->
+    <div class="proyecto">
+      <img src="img/semana13.png" alt="Semana13">
+      <div class="overlay">
+        <div class="info">
+          <h4>Semana13</h4>
+          <p>Descripción de Semana13</p>
+          <a href="img/Ejercicios_SQLServer-Rivera Aujatoma Cristian Esnaider.pdf" download class="btn-descargar">Descargar PDF</a>
+        </div>
+      </div>
+    </div>
+
+
+
+    <!-- Proyecto 15 -->
+   
+  </div>
+</section>
+<section id="contacto">
+  <h2>Contacto</h2>
+  <form id="formulario-contacto">
+    <div class="campo">
+      <label for="nombre">Nombre</label>
+      <input type="text" id="nombre" name="nombre" required>
+    </div>
+    <div class="campo">
+      <label for="correo">Correo</label>
+      <input type="email" id="correo" name="correo" required>
+    </div>
+    <div class="campo">
+      <label for="asunto">Asunto</label>
+      <input type="text" id="asunto" name="asunto" required>
+    </div>
+    <div class="campo">
+      <label for="mensaje">Mensaje</label>
+      <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+    </div>
+    <button type="submit">Enviar</button>
+    <div id="mensaje-exito" style="display: none; color: green; margin-top: 15px; font-weight: bold;">
+      ¡Mensaje enviado correctamente!
+    </div>
+  </form>
+</section>
+
+
+<script>
+  document.getElementById('formulario-contacto').addEventListener('submit', function(e) {
+    e.preventDefault(); // Evita recarga de página
+    document.getElementById('mensaje-exito').style.display = 'block';
+    this.reset(); // Limpia los campos del formulario
+  });
+</script>
+
+
+
+
+    <!-- SECCION FOOTER -->
+    <footer>
+        <p>Todos los derechos reservados - 2025</p>
+        <div class="redes">
+            <a href="#"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram-square"></i></a>
+        </div>
+
+    </footer>
+<script>
+  function abrirModal() {
+    document.getElementById('modalRegistro').style.display = 'block';
+  }
+
+  function cerrarModal() {
+    document.getElementById('modalRegistro').style.display = 'none';
+  }
+
+  // Para cerrar el modal si se hace clic fuera de él
+  window.onclick = function(event) {
+    const modal = document.getElementById('modalRegistro');
+    if (event.target === modal) {
+      modal.style.display = 'none';
+    }
+  }
+</script>
+<div id="modalRegistro" class="modal">
+  <div class="modal-contenido">
+    <span class="cerrar" onclick="cerrarModal()">&times;</span>
+    <h2>Registrar</h2>
+    <form onsubmit="return false;">
+      <label for="usuario">Usuario</label>
+      <input type="text" id="usuario" name="usuario" required>
+
+      <label for="password">Contraseña</label>
+      <input type="password" id="password" name="password" required>
+
+      <button type="button" class="boton" onclick="registrarUsuario()">Registrarse</button>
+
+    </form>
+  </div>
+</div>
+<script>
+  function abrirModal() {
+    document.getElementById("modalRegistro").style.display = "block";
+  }
+
+  function cerrarModal() {
+    document.getElementById("modalRegistro").style.display = "none";
+  }
+
+  function registrarUsuario() {
+    // Simulación de guardado (aquí iría AJAX o PHP en proyectos reales)
+    alert("Usuario registrado correctamente");
+
+    // Cerrar modal
+    cerrarModal();
+
+    // Redirigir a la sección principal (puede ser "#inicio", "index.html", etc.)
+    window.location.href = "#inicio"; // o usa "index.html" si es otra página
+  }
+
+  // Cerrar al hacer clic fuera del modal
+  window.onclick = function(event) {
+    var modal = document.getElementById("modalRegistro");
+    if (event.target === modal) {
+      modal.style.display = "none";
+    }
+  };
+</script>
+
+
+</body>
+
+</html>
